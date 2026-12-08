@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+build/
+dist/
+# 打包产物和样片不上传
+*.exe
+*.zip
+*.mp4
+交付/log/

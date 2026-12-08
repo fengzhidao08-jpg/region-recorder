@@ -1,0 +1,30 @@
+[
+  {
+    "case": "region",
+    "path": "D:\\局部录制小工具\\验收\\2.1回归\\局部录屏_20261026_142732_743528.mp4",
+    "f9_available": false,
+    "button_start_stop": true,
+    "bar": [
+      12,
+      12,
+      297,
+      63
+    ],
+    "excluded": true,
+    "bar_crop_max_error": null
+  },
+  {
+    "case": "fullscreen",
+    "path": "D:\\局部录制小工具\\验收\\2.1回归\\局部录屏_20261026_142734_660365.mp4",
+    "f9_available": false,
+    "button_start_stop": true,
+    "bar": [
+      811,
+      12,
+      297,
+      63
+    ],
+    "excluded": true,
+    "bar_crop_max_error": 2
+  }
+]

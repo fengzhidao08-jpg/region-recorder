@@ -1,0 +1,20 @@
+第三方组件来源
+
+Python 3.10.11：https://www.python.org/
+Tk/Tcl：由 Python Windows 官方发行包提供，许可见 Python 许可和 Tcl/Tk 上游。
+MSS 10.2.0：https://github.com/BoboTiG/python-mss
+NumPy 2.2.6：https://numpy.org/
+PyAudioWPatch 0.2.12.9：https://github.com/s0d3s/PyAudioWPatch
+imageio-ffmpeg 0.6.0：https://github.com/imageio/imageio-ffmpeg
+PyInstaller 6.22.3：https://pyinstaller.org/（许可包含应用打包例外）
+
+FFmpeg：imageio-ffmpeg wheel 内的 Gyan FFmpeg 7.1 essentials x64 构建。
+该二进制使用 --enable-gpl --enable-version3；构建信息和 GPLv3 文本已附带。
+FFmpeg 的许可独立于 imageio-ffmpeg Python 包；详见同目录 FFmpeg 文件。
+上游源码：https://github.com/FFmpeg/FFmpeg/tree/n7.1
+二进制来源：https://github.com/imageio/imageio-binaries
+构建者：https://www.gyan.dev/ffmpeg/builds/
+许可说明：https://ffmpeg.org/legal.html
+
+本工具通过独立子进程调用 FFmpeg，保留各组件作者和许可。
+附带许可文本是本地交付材料；本次工作未做商业分发的完整源码供应链审计。
